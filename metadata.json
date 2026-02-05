@@ -1,0 +1,5 @@
+{
+  "name": "n8n Appointment Logic Studio",
+  "description": "A playground and generator for n8n code nodes that handle WhatsApp appointment booking logic, including date parsing, business hours validation (GST), and conflict checks.",
+  "requestFramePermissions": []
+}
